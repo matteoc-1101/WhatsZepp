@@ -4,6 +4,8 @@
 
 ![WhatsZepp icon](zepp-app/assets/bip6/icon.png)
 
+If you liked the project, please consider giving it a star ⭐, or—if you’d like—buying me a coffee at this link: https://buymeacoffee.com/matte_1101. Thanks!
+
 WhatsZepp is an independent, unofficial project. It uses WhatsApp’s linked-device protocol and is unaffiliated with WhatsApp, Meta, Amazfit, or Zepp Health. The project is distributed under the [MIT license](LICENSE).
 
 ## What’s in the beta
