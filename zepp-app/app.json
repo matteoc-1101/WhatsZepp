@@ -1,0 +1,66 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 9072601,
+    "appName": "WhatsZepp",
+    "appType": "app",
+    "version": {
+      "code": 34,
+      "name": "0.9 Beta"
+    },
+    "icon": "icon.png",
+    "vender": "WhatsZepp",
+    "description": "Messaggistica WhatsApp tramite companion Android"
+  },
+  "permissions": ["device:os.geolocation", "device:os.mic", "record", "media"],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "4.0",
+      "target": "4.2",
+      "minVersion": "4.0"
+    }
+  },
+  "targets": {
+    "bip6": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "deviceSource": 9765120,
+          "st": "s",
+          "dw": 390
+        },
+        {
+          "deviceSource": 9765121,
+          "st": "s",
+          "dw": 390
+        },
+        {
+          "deviceSource": 10158337,
+          "st": "s",
+          "dw": 390
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": { "appName": "WhatsZepp" },
+    "es-ES": { "appName": "WhatsZepp" },
+    "fr-FR": { "appName": "WhatsZepp" },
+    "it-IT": {
+      "appName": "WhatsZepp"
+    }
+  },
+  "defaultLanguage": "it-IT"
+}

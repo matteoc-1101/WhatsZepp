@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_connected">Connected</string>
+    <string name="status_loading">Loading the engine</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_number">Enter your number with country code</string>
+    <string name="status_pairing">Enter the code in Linked devices in WhatsApp</string>
+    <string name="status_pairing_error">WhatsApp did not provide a pairing code</string>
+    <string name="status_session_error">Could not read the saved session</string>
+    <string name="status_engine_error">Could not start the local engine</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_stopped">Service inactive</string>
+    <string name="connect">Connect</string>
+    <string name="resume_session">Resume session</string>
+    <string name="copy_code">Copy pairing code</string>
+    <string name="copy_token">Copy local API token</string>
+    <string name="contacts_access">Allow contacts for missing names</string>
+    <string name="gallery_access">Gallery access</string>
+    <string name="stop_service">Stop service</string>
+    <string name="pairing_code">WhatsApp code</string>
+    <string name="bridge_active">Local connection active</string>
+</resources>

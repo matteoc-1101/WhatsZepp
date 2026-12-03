@@ -1,0 +1,10 @@
+{
+  "name": "whatszepp-companion-engine",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@oxidezap/baileyrs": "0.3.18",
+    "@oxidezap/whatsapp-rust-bridge": "0.26.8",
+    "esbuild": "0.25.12"
+  }
+}

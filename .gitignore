@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.zab
+*.apk
+*.jks
+*.log
+.env
+.env.*
+session/
+auth_info/
+.tooling/
+.npm-cache/
+.zeus/

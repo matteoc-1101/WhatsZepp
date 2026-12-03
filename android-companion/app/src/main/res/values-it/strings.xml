@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_connected">Connesso</string>
+    <string name="status_loading">Caricamento del motore</string>
+    <string name="status_connecting">Connessione in corso</string>
+    <string name="status_number">Inserisci il numero con prefisso internazionale</string>
+    <string name="status_pairing">Inserisci il codice in Dispositivi collegati su WhatsApp</string>
+    <string name="status_pairing_error">WhatsApp non ha fornito un codice di associazione</string>
+    <string name="status_session_error">Archivio della sessione non leggibile</string>
+    <string name="status_engine_error">Impossibile avviare il motore locale</string>
+    <string name="status_disconnected">Connessione interrotta</string>
+    <string name="status_stopped">Servizio inattivo</string>
+    <string name="connect">Connetti</string>
+    <string name="resume_session">Riprendi sessione</string>
+    <string name="copy_code">Copia codice di associazione</string>
+    <string name="copy_token">Copia token API locale</string>
+    <string name="contacts_access">Accesso rubrica per nomi mancanti</string>
+    <string name="gallery_access">Accesso galleria</string>
+    <string name="stop_service">Ferma servizio</string>
+    <string name="pairing_code">Codice WhatsApp</string>
+    <string name="bridge_active">Collegamento locale attivo</string>
+</resources>
